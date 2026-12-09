@@ -1,0 +1,36 @@
+name: Bug Report
+description: Report a bug in EchoPods
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for reporting an issue with EchoPods! Remember EchoPods collects zero telemetry, so details here help enormously.
+  - type: input
+    id: app-version
+    attributes:
+      label: EchoPods Version
+      placeholder: e.g. v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: device-os
+    attributes:
+      label: Android Device, OS & Mode
+      placeholder: e.g. Pixel 9 / Android 16 (Rootless) or OnePlus 12 / LSPosed
+    validations:
+      required: true
+  - type: input
+    id: buds-model
+    attributes:
+      label: Earbud Model & Firmware
+      placeholder: e.g. AirPods Pro (2nd Gen)
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and exact steps to reproduce it.
+    validations:
+      required: true

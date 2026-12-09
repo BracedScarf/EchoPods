@@ -1,0 +1,39 @@
+EchoPods — Attribution, Copyright & Modification Notice
+=======================================================
+
+This software is distributed under the GNU General Public License v3.0
+(see LICENSE in the repository root).
+
+1. Upstream Project Attribution (GPL v3.0)
+------------------------------------------
+EchoPods is a modified derivative work based on LibrePods (v2.0.0-alpha.4):
+  Copyright (C) 2025 LibrePods contributors
+  Licensed under the GNU General Public License v3.0 (GPL-3.0).
+
+2. Summary of Modifications in EchoPods (per GPL v3.0 Section 5a)
+-----------------------------------------------------------------
+Compared to the upstream LibrePods v2.0.0-alpha.4 snapshot, EchoPods
+introduces the following modifications:
+  - Rebranded package identity (com.echopods.app, v1.1.0), launcher icons,
+    and localized strings across all 13 supported locales to EchoPods.
+  - Added dual-world visual theme architecture contrasting Spatial Liquid Glass
+    and Material 3 Expressive palettes with coordinated motion primitives
+    (MotionSystem, ThemeMorphHost, echoPodsBackdrop).
+  - Added 10 curated custom theme presets (EchoThemePreset + ThemePresetStrip:
+    Crimson Noir, Midnight Cobalt, Matrix Emerald, Solar Gold, Cyberpunk Neon,
+    Royal Amethyst, Sunset Ember, Arctic Frost, Sakura Rose, Stealth Mono).
+  - Rebuilt onboarding flow with custom generative Canvas animations
+    (EchoPodsOpeningHero, DualWorldMorphHero, LocalVaultShieldHero,
+    StackScannerHero, InterlockingGearsHero, PermissionRadarHero).
+  - Fixed page transition flashes and fast-tap responsiveness in SwipeBack and
+    StyledScaffold, disconnected ANC tile state display, and Settings card UI.
+  - Added project documentation, legal notices, security policy, and build tooling.
+
+3. Third-Party Open-Source Libraries
+------------------------------------
+- Kyant0/AndroidLiquidGlass — Apache License 2.0 (Glassmorphism & lens effects)
+- chrisbanes/haze — Apache License 2.0 (Progressive & layered blur effects)
+- MaterialKolor — MIT License (Dynamic Material You tonal palette generation)
+- Android Jetpack, Navigation 3, Room3, Protocol Buffers, and libxposed
+  components per their respective licenses (viewable inside the app under
+  Settings -> Open Source Licenses).

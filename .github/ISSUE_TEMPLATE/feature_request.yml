@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an improvement or new capability for EchoPods
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Description
+      description: Explain what you want EchoPods to do and why it would be helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Mention any specific design system (Spatial Liquid Glass vs Material 3 Expressive) or device hardware details.
+    validations:
+      required: false

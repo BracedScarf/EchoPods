@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <radialGradient id="bgGlow1" cx="25%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#05060A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="80%" cy="75%" r="50%">
+      <stop offset="0%" stop-color="#5AC8FA" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#05060A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2233" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0E121B" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="specular" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#5AC8FA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#05060A"/>
+  <rect width="1600" height="900" fill="url(#bgGlow1)"/>
+  <rect width="1600" height="900" fill="url(#bgGlow2)"/>
+
+  <!-- Header -->
+  <text x="800" y="78" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5">Dynamic Island, Popups &amp; Widgets</text>
+  <text x="800" y="114" text-anchor="middle" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20">System-wide live telemetry, case-open cards, Quick Settings tile &amp; home widgets</text>
+
+  <!-- 1. Dynamic Island Capsule (Top Center) -->
+  <g transform="translate(380, 152)">
+    <rect x="0" y="0" width="840" height="128" rx="64" fill="url(#glassCard)" stroke="url(#specular)" stroke-width="1.5"/>
+    <!-- Glow dot & Buds Icon Badge -->
+    <circle cx="72" cy="64" r="34" fill="#0A84FF" fill-opacity="0.18" stroke="#5AC8FA" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path d="M58 53 C52 53 49 60 54 66 L58 70 L58 84 C58 86 62 86 62 84 L62 63 C62 56 60 53 58 53 Z M86 53 C92 53 95 60 90 66 L86 70 L86 84 C86 86 82 86 82 84 L82 63 C82 56 84 53 86 53 Z" fill="#5AC8FA"/>
+
+    <text x="128" y="54" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="700">EchoPods Pro • Dynamic Island</text>
+    <text x="128" y="86" fill="#5AC8FA" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="600">Noise Cancellation Active</text>
+
+    <!-- L / R Battery Pills inside Island -->
+    <g transform="translate(500, 32)">
+      <rect x="0" y="0" width="144" height="64" rx="32" fill="#182235" stroke="#30D158" stroke-opacity="0.4" stroke-width="1.5"/>
+      <text x="26" y="40" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700">L</text>
+      <text x="64" y="41" fill="#30D158" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="700">96%</text>
+    </g>
+    <g transform="translate(662, 32)">
+      <rect x="0" y="0" width="144" height="64" rx="32" fill="#182235" stroke="#30D158" stroke-opacity="0.4" stroke-width="1.5"/>
+      <text x="26" y="40" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700">R</text>
+      <text x="64" y="41" fill="#30D158" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="700">94%</text>
+    </g>
+  </g>
+
+  <!-- 2. Case-Open Proximity Card (Bottom Left) -->
+  <g transform="translate(110, 328)">
+    <rect x="0" y="0" width="660" height="490" rx="38" fill="url(#glassCard)" stroke="url(#specular)" stroke-width="1.5"/>
+    <text x="44" y="58" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="700">Case-Open Proximity Card</text>
+    <text x="44" y="90" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17">Instant BLE 0x004C popup with live L / R / Case charging state</text>
+
+    <!-- Stylized Charging Case + Earbuds Art -->
+    <g transform="translate(185, 128)">
+      <rect x="75" y="40" width="140" height="122" rx="32" fill="#182236" stroke="#5AC8FA" stroke-opacity="0.55" stroke-width="2"/>
+      <line x1="75" y1="86" x2="215" y2="86" stroke="#2D3A54" stroke-width="2"/>
+      <circle cx="145" cy="116" r="6" fill="#30D158"/>
+      <!-- Left Pod -->
+      <ellipse cx="42" cy="70" rx="26" ry="30" fill="#1E2B42" stroke="#5AC8FA" stroke-width="2"/>
+      <rect x="34" y="92" width="16" height="58" rx="8" fill="#1E2B42" stroke="#5AC8FA" stroke-width="2"/>
+      <!-- Right Pod -->
+      <ellipse cx="248" cy="70" rx="26" ry="30" fill="#1E2B42" stroke="#5AC8FA" stroke-width="2"/>
+      <rect x="240" y="92" width="16" height="58" rx="8" fill="#1E2B42" stroke="#5AC8FA" stroke-width="2"/>
+    </g>
+
+    <!-- 3 Circular Battery Rings -->
+    <g transform="translate(56, 326)">
+      <!-- Left Ring -->
+      <rect x="0" y="0" width="172" height="128" rx="24" fill="#121826" stroke="#263147" stroke-width="1"/>
+      <circle cx="86" cy="52" r="28" fill="none" stroke="#253045" stroke-width="7"/>
+      <circle cx="86" cy="52" r="28" fill="none" stroke="#30D158" stroke-width="7" stroke-dasharray="165 180" stroke-linecap="round" transform="rotate(-90 86 52)"/>
+      <text x="86" y="59" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700">96%</text>
+      <text x="86" y="106" text-anchor="middle" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="600">Left Bud</text>
+
+      <!-- Right Ring -->
+      <rect x="188" y="0" width="172" height="128" rx="24" fill="#121826" stroke="#263147" stroke-width="1"/>
+      <circle cx="274" cy="52" r="28" fill="none" stroke="#253045" stroke-width="7"/>
+      <circle cx="274" cy="52" r="28" fill="none" stroke="#30D158" stroke-width="7" stroke-dasharray="160 180" stroke-linecap="round" transform="rotate(-90 274 52)"/>
+      <text x="274" y="59" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700">94%</text>
+      <text x="274" y="106" text-anchor="middle" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="600">Right Bud</text>
+
+      <!-- Case Ring -->
+      <rect x="376" y="0" width="172" height="128" rx="24" fill="#121826" stroke="#263147" stroke-width="1"/>
+      <circle cx="462" cy="52" r="28" fill="none" stroke="#253045" stroke-width="7"/>
+      <circle cx="462" cy="52" r="28" fill="none" stroke="#5AC8FA" stroke-width="7" stroke-dasharray="142 180" stroke-linecap="round" transform="rotate(-90 462 52)"/>
+      <text x="462" y="59" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700">82%</text>
+      <text x="462" y="106" text-anchor="middle" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="600">Charging Case</text>
+    </g>
+  </g>
+
+  <!-- 3. Right Stack: Quick Settings Tile + Home Screen Widgets -->
+  <g transform="translate(820, 328)">
+    <!-- Quick Settings Card -->
+    <rect x="0" y="0" width="670" height="225" rx="34" fill="url(#glassCard)" stroke="url(#specular)" stroke-width="1.5"/>
+    <text x="40" y="52" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="26" font-weight="700">Android Quick Settings &amp; Live Notification</text>
+    <text x="40" y="82" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16">One-tap ANC mode cycling right from the system shade</text>
+
+    <!-- QS Tile Mockup -->
+    <g transform="translate(40, 110)">
+      <rect x="0" y="0" width="286" height="84" rx="26" fill="url(#cyanGrad)"/>
+      <circle cx="44" cy="42" r="22" fill="#FFFFFF" fill-opacity="0.22"/>
+      <path d="M35 42 C35 35 53 35 53 42 M38 48 L50 48" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <text x="80" y="38" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19" font-weight="700">Noise Cancellation</text>
+      <text x="80" y="62" fill="#E6F4FF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">EchoPods Pro</text>
+    </g>
+
+    <!-- Notification Pill Mockup -->
+    <g transform="translate(348, 110)">
+      <rect x="0" y="0" width="282" height="84" rx="26" fill="#131926" stroke="#2D3952" stroke-width="1.5"/>
+      <circle cx="44" cy="42" r="18" fill="#30D158" fill-opacity="0.2"/>
+      <circle cx="44" cy="42" r="7" fill="#30D158"/>
+      <text x="76" y="38" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="600">L 96% • R 94% • C 82%</text>
+      <text x="76" y="62" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">Persistent telemetry active</text>
+    </g>
+
+    <!-- Home Screen Widgets Card -->
+    <rect x="0" y="255" width="670" height="235" rx="34" fill="url(#glassCard)" stroke="url(#specular)" stroke-width="1.5"/>
+    <text x="40" y="307" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="26" font-weight="700">Home-Screen Battery &amp; ANC Widgets</text>
+    <text x="40" y="337" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16">Configurable launcher widgets for instant mode switches &amp; battery rings</text>
+
+    <!-- 4 Mini Mode Pills inside Widget -->
+    <g transform="translate(40, 364)">
+      <rect x="0" y="0" width="140" height="92" rx="22" fill="#121826" stroke="#28334A" stroke-width="1"/>
+      <text x="70" y="54" text-anchor="middle" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="600">Off</text>
+
+      <rect x="150" y="0" width="140" height="92" rx="22" fill="#121826" stroke="#28334A" stroke-width="1"/>
+      <text x="220" y="54" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="600">Transparency</text>
+
+      <rect x="300" y="0" width="140" height="92" rx="22" fill="#121826" stroke="#28334A" stroke-width="1"/>
+      <text x="370" y="54" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="600">Adaptive</text>
+
+      <rect x="450" y="0" width="140" height="92" rx="22" fill="#0A84FF" fill-opacity="0.25" stroke="#5AC8FA" stroke-width="1.5"/>
+      <text x="520" y="54" text-anchor="middle" fill="#5AC8FA" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="700">ANC</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+*/build/
+build/
+.cxx/
+captures/
+*.hprof
+
+# Local secrets & signing configs (NEVER commit)
+local.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+google-services.json
+
+# Release binaries & staging
+release-staging/
+release/
+*.apk
+*.aab
+*.apks
+
+# IDE & OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

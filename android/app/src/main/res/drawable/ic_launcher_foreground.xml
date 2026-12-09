@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer acoustic wave rings -->
+    <path
+        android:pathData="M29,40 C24,47 24,61 29,68"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="25"
+                android:startY="40"
+                android:endX="25"
+                android:endY="68">
+                <item android:color="#FF5AC8FA" android:offset="0" />
+                <item android:color="#FF0A84FF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M79,40 C84,47 84,61 79,68"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="83"
+                android:startY="40"
+                android:endX="83"
+                android:endY="68">
+                <item android:color="#FF5AC8FA" android:offset="0" />
+                <item android:color="#FF0A84FF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner acoustic wave arcs -->
+    <path
+        android:pathData="M37.5,43.5 C34,49 34,59 37.5,64.5"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="35"
+                android:startY="43"
+                android:endX="35"
+                android:endY="65">
+                <item android:color="#FFFFFFFF" android:offset="0" />
+                <item android:color="#FF7DD3FC" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M70.5,43.5 C74,49 74,59 70.5,64.5"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="73"
+                android:startY="43"
+                android:endX="73"
+                android:endY="65">
+                <item android:color="#FFFFFFFF" android:offset="0" />
+                <item android:color="#FF7DD3FC" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Center sculptural acoustic core / bud silhouette -->
+    <path android:pathData="M54,34 C46.5,34 42,39.5 42,46.5 C42,51.5 44.5,55.5 49,57.5 L49,70.5 C49,73.2 51.2,75 54,75 C56.8,75 59,73.2 59,70.5 L59,57.5 C63.5,55.5 66,51.5 66,46.5 C66,39.5 61.5,34 54,34 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="34"
+                android:endX="54"
+                android:endY="75">
+                <item android:color="#FFFFFFFF" android:offset="0" />
+                <item android:color="#FFD6ECFF" android:offset="0.6" />
+                <item android:color="#FF5AC8FA" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Glowing acoustic sensor dot -->
+    <path
+        android:pathData="M54,46m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0"
+        android:fillColor="#FF0A84FF" />
+</vector>

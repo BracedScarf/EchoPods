@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <radialGradient id="greenAura" cx="50%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#30D158" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#05060A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueAura" cx="15%" cy="40%" r="40%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05060A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassBox" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2233" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0E121B" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="spec" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#161E2E" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="#05060A"/>
+  <rect width="1600" height="900" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1600" height="900" fill="url(#blueAura)"/>
+  <rect width="1600" height="900" fill="url(#greenAura)"/>
+
+  <!-- Header -->
+  <text x="800" y="76" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="38" font-weight="700">100% On-Device • Zero Trackers • GNU GPL v3.0</text>
+  <text x="800" y="112" text-anchor="middle" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20">Local Bluetooth L2CAP / BLE Continuity stack, rootless &amp; LSPosed paths, plus 10 curated themes</text>
+
+  <!-- Node 1 (Left): Hardware Protocols -->
+  <g transform="translate(90, 175)">
+    <rect x="0" y="0" width="380" height="330" rx="34" fill="url(#glassBox)" stroke="#5AC8FA" stroke-opacity="0.4" stroke-width="1.5"/>
+    <circle cx="190" cy="86" r="44" fill="#0A84FF" fill-opacity="0.18" stroke="#5AC8FA" stroke-width="2"/>
+    <path d="M172 72 C164 72 160 80 166 88 L172 94 L172 110 C172 113 177 113 177 110 L177 84 C177 75 175 72 172 72 Z M208 72 C216 72 220 80 214 88 L208 94 L208 110 C208 113 203 113 203 110 L203 84 C203 75 205 72 208 72 Z" fill="#5AC8FA"/>
+    <text x="190" y="170" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="700">Wireless Earbuds</text>
+    <text x="190" y="205" text-anchor="middle" fill="#5AC8FA" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="600">BR/EDR L2CAP (PSM 0x1001)</text>
+    <text x="190" y="232" text-anchor="middle" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">AACP Control + RTBuddy Sensors</text>
+    <text x="190" y="259" text-anchor="middle" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">BLE Continuity 0x004C (AES/IRK)</text>
+    <rect x="65" y="278" width="250" height="30" rx="15" fill="#121C2E"/>
+    <text x="190" y="298" text-anchor="middle" fill="#9ACBFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600">DIRECT LOCAL RADIO LINK</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="470" y1="340" x2="585" y2="340" stroke="#30D158" stroke-width="3" stroke-dasharray="8 6"/>
+  <circle cx="585" cy="340" r="6" fill="#30D158"/>
+
+  <!-- Node 2 (Center): Emerald Privacy Shield -->
+  <g transform="translate(595, 165)">
+    <rect x="0" y="0" width="410" height="350" rx="38" fill="url(#glassBox)" stroke="#30D158" stroke-opacity="0.6" stroke-width="2"/>
+    <path d="M205 46 L262 72 L262 120 C262 162 238 190 205 204 C172 190 148 162 148 120 L148 72 Z" fill="#30D158" fill-opacity="0.18" stroke="#30D158" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M184 126 L199 141 L228 110" fill="none" stroke="#30D158" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="205" y="246" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="25" font-weight="700">Local Privacy Vault</text>
+    <text x="205" y="278" text-anchor="middle" fill="#30D158" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="600">Zero Analytics • Zero Telemetry</text>
+    <text x="205" y="305" text-anchor="middle" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">Room3 + CBOR Preferences &amp; Local WAVs</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <path d="M1005 340 L1065 340 L1065 245 L1120 245" fill="none" stroke="#5AC8FA" stroke-width="3"/>
+  <path d="M1065 340 L1065 425 L1120 425" fill="none" stroke="#C0B0FF" stroke-width="3"/>
+
+  <!-- Node 3A (Top Right): Rootless Mode -->
+  <g transform="translate(1130, 175)">
+    <rect x="0" y="0" width="380" height="150" rx="28" fill="url(#glassBox)" stroke="#5AC8FA" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="30" y="48" fill="#5AC8FA" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">NO ROOT REQUIRED</text>
+    <text x="30" y="80" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="700">Rootless Mode</text>
+    <text x="30" y="110" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">Android 17+ • Pixel 16+ (CP1A) • ColorOS 16+</text>
+  </g>
+
+  <!-- Node 3B (Bottom Right): LSPosed Mode -->
+  <g transform="translate(1130, 355)">
+    <rect x="0" y="0" width="380" height="150" rx="28" fill="url(#glassBox)" stroke="#C0B0FF" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="30" y="48" fill="#C0B0FF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">ANDROID 13+ FULL STACK</text>
+    <text x="30" y="80" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="700">LSPosed / Xposed Hooks</text>
+    <text x="30" y="110" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">libfluoride_hooks (DID 0x004C) + System Icons</text>
+  </g>
+
+  <!-- Bottom Strip: 10 Curated EchoThemePresets -->
+  <g transform="translate(90, 565)">
+    <rect x="0" y="0" width="1420" height="270" rx="34" fill="url(#glassBox)" stroke="url(#spec)" stroke-width="1.5"/>
+    <text x="40" y="52" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="700">10 Curated EchoPods Theme Presets + Wallpaper Dynamic &amp; Full HSL Tuner</text>
+    <text x="40" y="82" fill="#8E96A8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16">Instant contrast-tuned light &amp; AMOLED dark palettes applied across Spatial Liquid Glass and Material 3 Expressive</text>
+
+    <!-- Swatch Row (5 top + 5 bottom) -->
+    <!-- Row 1 -->
+    <g transform="translate(40, 110)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600">
+      <rect x="0" y="0" width="256" height="54" rx="18" fill="#13090C" stroke="#FF2A3B" stroke-width="1.5"/>
+      <circle cx="28" cy="27" r="12" fill="#FF2A3B"/><text x="52" y="32" fill="#FFF5F6">Crimson Noir (Red &amp; Black)</text>
+
+      <rect x="272" y="0" width="256" height="54" rx="18" fill="#0A0F1C" stroke="#3D8BFF" stroke-width="1.5"/>
+      <circle cx="300" cy="27" r="12" fill="#3D8BFF"/><text x="324" y="32" fill="#F2F7FF">Midnight Cobalt</text>
+
+      <rect x="544" y="0" width="256" height="54" rx="18" fill="#09150E" stroke="#00E676" stroke-width="1.5"/>
+      <circle cx="572" cy="27" r="12" fill="#00E676"/><text x="596" y="32" fill="#F0FFF4">Matrix Emerald</text>
+
+      <rect x="816" y="0" width="256" height="54" rx="18" fill="#161207" stroke="#FFC107" stroke-width="1.5"/>
+      <circle cx="844" cy="27" r="12" fill="#FFC107"/><text x="868" y="32" fill="#FFFDF0">Solar Gold</text>
+
+      <rect x="1088" y="0" width="256" height="54" rx="18" fill="#1A0B18" stroke="#FF2E93" stroke-width="1.5"/>
+      <circle cx="1116" cy="27" r="12" fill="#FF2E93"/><text x="1140" y="32" fill="#FFF2F9">Cyberpunk Neon</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(40, 180)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600">
+      <rect x="0" y="0" width="256" height="54" rx="18" fill="#130C1E" stroke="#B46BFF" stroke-width="1.5"/>
+      <circle cx="28" cy="27" r="12" fill="#B46BFF"/><text x="52" y="32" fill="#F9F2FF">Royal Amethyst</text>
+
+      <rect x="272" y="0" width="256" height="54" rx="18" fill="#1A0E09" stroke="#FF6D3B" stroke-width="1.5"/>
+      <circle cx="300" cy="27" r="12" fill="#FF6D3B"/><text x="324" y="32" fill="#FFF4EE">Sunset Ember</text>
+
+      <rect x="544" y="0" width="256" height="54" rx="18" fill="#08161C" stroke="#00E5FF" stroke-width="1.5"/>
+      <circle cx="572" cy="27" r="12" fill="#00E5FF"/><text x="596" y="32" fill="#F0FCFF">Arctic Frost</text>
+
+      <rect x="816" y="0" width="256" height="54" rx="18" fill="#1A0E14" stroke="#FF7AA8" stroke-width="1.5"/>
+      <circle cx="844" cy="27" r="12" fill="#FF7AA8"/><text x="868" y="32" fill="#FFF2F7">Sakura Rose</text>
+
+      <rect x="1088" y="0" width="256" height="54" rx="18" fill="#121214" stroke="#F4F4F6" stroke-width="1.5"/>
+      <circle cx="1116" cy="27" r="12" fill="#F4F4F6"/><text x="1140" y="32" fill="#FFFFFF">Stealth Mono</text>
+    </g>
+  </g>
+</svg>
