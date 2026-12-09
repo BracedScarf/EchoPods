@@ -22,6 +22,16 @@
 
 ---
 
+## What's New in v1.1.0
+
+> Full changelog: [`CHANGELOG.md`](CHANGELOG.md) · [`v1.0.0...v1.1.0` diff](https://github.com/BracedScarf/EchoPods/compare/v1.0.0...v1.1.0)
+
+- **10 Curated Custom Theme Presets:** Added `Crimson Noir` *(Red & Black)*, `Midnight Cobalt`, `Matrix Emerald`, `Solar Gold`, `Cyberpunk Neon`, `Royal Amethyst`, `Sunset Ember`, `Arctic Frost`, `Sakura Rose`, and `Stealth Mono` with preset-matched aurora backdrops.
+- **Animated Setup Visuals:** Added `InterlockingGearsHero` canvas animation alongside the multi-step onboarding heroes, and unlocked Appearance settings before first earbud connection.
+- **Navigation & UI Bug Fixes:** Fixed page-transition flashes and post-back fast-tap latency (`SwipeBackSceneStrategy` + `StyledListItem`), removed the top header gradient hairline artifact (`StyledScaffold`), guarded disconnected ANC `98%`/`Off` placeholders, fixed mismatched tile/card boxes, and removed the misplaced home top-bar theme button.
+
+---
+
 ## Why EchoPods?
 
 Wireless earbuds built for closed ecosystems leave Android users without battery rings, case-open popups, noise-control toggles, stem customization, conversational ducking, or firmware EQ tuning. **EchoPods** implements the on-device Bluetooth L2CAP (**AACP** / **RTBuddy**) and encrypted **BLE Continuity** protocols directly on Android—with zero background cloud servers, zero analytics, and a dual-world interface you can tailor to your phone.
